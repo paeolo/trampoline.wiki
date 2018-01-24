@@ -21,7 +21,7 @@ From StartOS to AUTOSTART task: A GPIO output is switched on just before StartOS
 
 An autostart task activates a lower or equal priority task. No preemption occurs. A GPIO output is switched on just before ActivateTask, A second GPIO output is switched on just after ActivateTask.
 
-* EXTENDED: **2.70µs**
+* HEAP: **2.70µs**
 * FIFO: **2.40µs**
 
 ### Greater priority task
