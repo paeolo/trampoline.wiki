@@ -29,7 +29,7 @@ An autostart task activates a lower or equal priority task. No preemption occurs
 An autostart task activates a higher priority task. A preemption occurs. A GPIO output is switched on just before ActivateTask, A second GPIO output is switched on at start of the activated task.
 
 * EXTENDED: **5.02µs**
-* STANDARD: **5.01µs**
+* FIFO: **4.30µs**
 
 ## SetEvent
 
