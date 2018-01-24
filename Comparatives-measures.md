@@ -1,4 +1,5 @@
-# Measures of time taken by Trampoline Services. Comparison between HEAP/FIFO implementations of the ready list
+# Measures of time taken by Trampoline Services.
+Comparison between HEAP/FIFO implementations of the ready list
 
 Time is measured with a scope between two GPIO output changes.
 
