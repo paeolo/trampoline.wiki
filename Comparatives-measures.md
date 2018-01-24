@@ -19,7 +19,7 @@ From StartOS to AUTOSTART task: A GPIO output is switched on just before StartOS
 
 Similar to the previous one but with 10 auto-start Tasks with lower priority than the AUTOSTART Task.
 
-* HEAP: **5.80µs**
+* HEAP: **13.44µs**
 * FIFO: **9.52µs**
 
 ## ActivateTask
