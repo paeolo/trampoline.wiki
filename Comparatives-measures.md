@@ -12,8 +12,8 @@ Time is measured with a scope between two GPIO output changes.
 
 From StartOS to AUTOSTART task: A GPIO output is switched on just before StartOS, A second GPIO output is switched on at start of the AUTOSTART task
 
-* HEAP: **5.800µs**
-* FIFO: **5.6µs**
+* HEAP: **5.80µs**
+* FIFO: **5.48µs**
 
 ## ActivateTask
 
