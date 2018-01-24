@@ -1,5 +1,4 @@
-# Measures of time taken by Trampoline Services.
-# Comparison between HEAP/FIFO implementations of the ready list
+# Measures of time taken by Trampoline Services
 
 Time is measured with a scope between two GPIO output changes.
 
@@ -8,6 +7,7 @@ Time is measured with a scope between two GPIO output changes.
 * Optimization: -O3
 * Scope: RIGOL MSO1104Z 100MHz 4 channels oscilloscope.
 
+# Comparison between HEAP/FIFO implementations of the ready list
 ## StartOS
 
 From StartOS to AUTOSTART task: A GPIO output is switched on just before StartOS, A second GPIO output is switched on at start of the AUTOSTART task
