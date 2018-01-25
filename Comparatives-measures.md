@@ -58,6 +58,6 @@ A higher priority task sets an event to a lower priority extended task. the exte
 
 A lower priority task sets an event to a higher priority extended task. the extended task is WAITING. A preemption occurs. A GPIO output is switched on just before SetEvent, A second GPIO output is switched on juste after the WaitEvent.
 
-* EXTENDED: **4.60µs**
+* HEAP: **4.60µs**
 * FIFO: **4.02µs**
 
